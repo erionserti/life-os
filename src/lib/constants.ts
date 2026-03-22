@@ -2,7 +2,7 @@ import type { ResponsiveLayouts } from 'react-grid-layout';
 
 export const WIDGET_IDS = [
   'clock', 'weather', 'tasks', 'calendar', 'finance',
-  'habits', 'notes', 'bookmarks', 'timer', 'inspiration',
+  'habits', 'notes', 'bookmarks', 'timer', 'inspiration', 'telegram',
 ] as const;
 
 export type WidgetId = (typeof WIDGET_IDS)[number];
@@ -25,6 +25,7 @@ export const DEFAULT_LAYOUTS: ResponsiveLayouts = {
     { i: 'finance', x: 6, y: 7, w: 6, h: 4, minW: 4, minH: 3 },
     { i: 'notes', x: 0, y: 11, w: 8, h: 4, minW: 3, minH: 3 },
     { i: 'bookmarks', x: 8, y: 11, w: 4, h: 4, minW: 2, minH: 2 },
+    { i: 'telegram', x: 0, y: 15, w: 4, h: 5, minW: 3, minH: 3 },
   ],
   md: [
     { i: 'clock', x: 0, y: 0, w: 4, h: 2, minW: 2, minH: 2 },
@@ -37,6 +38,7 @@ export const DEFAULT_LAYOUTS: ResponsiveLayouts = {
     { i: 'finance', x: 0, y: 13, w: 8, h: 4, minW: 4, minH: 3 },
     { i: 'notes', x: 0, y: 17, w: 8, h: 4, minW: 3, minH: 3 },
     { i: 'bookmarks', x: 0, y: 21, w: 8, h: 3, minW: 2, minH: 2 },
+    { i: 'telegram', x: 0, y: 24, w: 4, h: 5, minW: 3, minH: 3 },
   ],
   sm: [
     { i: 'clock', x: 0, y: 0, w: 4, h: 2, minW: 2, minH: 2 },
@@ -49,5 +51,6 @@ export const DEFAULT_LAYOUTS: ResponsiveLayouts = {
     { i: 'notes', x: 0, y: 26, w: 4, h: 4, minW: 3, minH: 3 },
     { i: 'bookmarks', x: 0, y: 30, w: 4, h: 3, minW: 2, minH: 2 },
     { i: 'inspiration', x: 0, y: 33, w: 4, h: 2, minW: 2, minH: 2 },
+    { i: 'telegram', x: 0, y: 35, w: 4, h: 5, minW: 3, minH: 3 },
   ],
 };

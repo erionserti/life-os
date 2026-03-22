@@ -58,4 +58,9 @@ export const WIDGET_REGISTRY: Record<string, WidgetRegistration> = {
     meta: { name: 'Inspiration', icon: '💡', defaultW: 4, defaultH: 2, minW: 2, minH: 2 },
     component: lazy(() => import('@/components/widgets/inspiration/InspirationWidget')),
   },
+  telegram: {
+    id: 'telegram',
+    meta: { name: 'Telegram', icon: '✈️', defaultW: 4, defaultH: 5, minW: 3, minH: 3 },
+    component: lazy(() => import('@/components/widgets/telegram/TelegramWidget')),
+  },
 };
